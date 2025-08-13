@@ -19,8 +19,8 @@
 const pathum = {
   name: "Pathum Rathnayake",
   location: "Kandy, Sri Lanka 🇱🇰",
-  email: "damithadananjalie@gmail.com",
-  pronouns: "He/Him",
+  email: "pathumrathnayake47@gmail.com",
+  pronouns: "pathumaa",
   
   languages: ["JavaScript", "TypeScript", "Python", "Java", "C#", "Dart"],
   
